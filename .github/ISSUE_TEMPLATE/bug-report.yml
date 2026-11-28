@@ -1,0 +1,44 @@
+name: Bug report / 问题反馈
+description: Tell us what went wrong in WhatsApp Pilot. / 反馈遇到的问题。
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve WhatsApp Pilot. You may write in English or Chinese.
+        感谢帮助改进 WhatsApp Pilot，可以使用英文或中文。
+        Issues in this public repository are visible to everyone. Remove private messages, phone numbers and other personal details from screenshots.
+        此公开仓库的反馈所有人均可查看，截图请隐去私人聊天、电话号码及其他个人信息。
+  - type: input
+    id: version
+    attributes:
+      label: App version / 软件版本
+      description: Find this in Settings → About. / 在「设置 → 关于」中查看。
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system / 操作系统
+      placeholder: Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened? / 问题描述
+      description: Describe the issue and the result you expected. / 描述实际情况和期望的结果。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      description: Tell us how to reproduce the problem. / 说明如何再次遇到这个问题。
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or extra context / 截图或补充说明
+      description: You can drag screenshots into this box. / 可以把截图拖入此处。

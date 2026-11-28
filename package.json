@@ -1,0 +1,13 @@
+{
+  "name": "whatsapp-pilot-website",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The bilingual WhatsApp Pilot product website for GitHub Pages.",
+  "scripts": {
+    "dev": "node scripts/serve.cjs",
+    "preview": "node scripts/serve.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

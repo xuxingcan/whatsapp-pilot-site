@@ -1,0 +1,28 @@
+name: Feature request / 功能建议
+description: Share an idea for WhatsApp Pilot. / 告诉我们你希望增加的功能。
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You may write in English or Chinese. Feedback in this public repository is publicly visible.
+        可以使用英文或中文，此公开仓库的反馈所有人均可查看。
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to improve? / 希望解决什么问题？
+      description: Describe when this would help you. / 描述这个功能的使用场景。
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your suggestion / 你的建议
+      description: What would you like WhatsApp Pilot to do? / 希望 WhatsApp Pilot 如何工作？
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context / 补充说明
+      description: Examples or screenshots are welcome. / 欢迎提供例子或截图。

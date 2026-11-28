@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c32">
+  <meta name="description" content="A little more power for your everyday WhatsApp. Keep saved messages, automate replies, organize chats, and send thoughtful broadcasts with WhatsApp Pilot for Windows.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="WhatsApp Pilot — More conversation. Less busywork.">
+  <meta property="og:description" content="Your familiar WhatsApp, with a more capable desktop workspace. Discover WhatsApp Pilot for Windows.">
+  <title>WhatsApp Pilot — More conversation. Less busywork.</title>
+  <link rel="icon" href="./assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site-config.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-3 2V11.5A8.5 8.5 0 0 1 9.5 3h3a8.5 8.5 0 0 1 8.5 8.5Z"/><path d="M7 9h8M7 13h5"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="m20.5 13.5-7 7a2 2 0 0 1-3 0l-8-8V3h9.5l8.5 7.5a2 2 0 0 1 0 3Z"/><circle cx="7.5" cy="7.5" r="1"/></symbol>
+    <symbol id="i-reply" viewBox="0 0 24 24"><path d="m9 5-6 6 6 6M3 11h10a7 7 0 0 1 7 7v2"/></symbol>
+    <symbol id="i-restore" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6M12 7v5l3 2"/></symbol>
+    <symbol id="i-broadcast" viewBox="0 0 24 24"><path d="m3 10 17-6v16L3 14v-4Zm4 5 2 6h4l-2-5M20 9l3 1v4l-3 1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-windows" viewBox="0 0 24 24"><path d="M3 4.5 10.5 3.5v8H3Zm9-1.3L21 2v9.5h-9ZM3 13h7.5v8L3 20Zm9 0h9v9l-9-1Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+    <symbol id="i-screen" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-language" viewBox="0 0 24 24"><path d="M3 5h12M9 2v3M6 5c0 6 4 9 8 11M12 5c0 6-4 9-9 11m11 5 4-12 4 12m-6.5-4h5"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M7 7h3v3H7Zm7 0h3v3h-3ZM7 14h3v3H7Zm7 0h3v3h-3Z"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h5m6 0h5M4 17h9m6 0h1"/><circle cx="12" cy="7" r="3"/><circle cx="16" cy="17" r="3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+  </defs></svg>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="WhatsApp Pilot home" data-i18n-label="homeLabel"><img src="./assets/app-icon.png" width="40" height="40" alt=""><span>WhatsApp <strong>Pilot</strong></span></a>
+      <nav class="desktop-nav" aria-label="Main navigation" data-i18n-label="navLabel"><a href="#features" data-i18n="navFeatures">Features</a><a href="#getting-started" data-i18n="navStart">How it works</a><a href="#faq" data-i18n="navFaq">FAQ</a></nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Website language" data-i18n-label="languageLabel"><button type="button" data-language="en" aria-pressed="true" lang="en">EN</button><span aria-hidden="true">/</span><button type="button" data-language="zh-CN" aria-pressed="false" lang="zh-CN">中文</button></div>
+        <a class="button button-small button-dark header-download" href="#download" data-i18n="navDownload">Get Pilot</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">YOUR WHATSAPP. UPGRADED.</span></p>
+        <h1><span data-i18n="heroTitle1">Less busywork.</span><br><span class="green-text" data-i18n="heroTitle2">More conversation.</span></h1>
+        <p class="hero-description" data-i18n="heroDescription">Your familiar WhatsApp, with a little more possibility. Organize your chats, put routine replies on autopilot, and keep what matters — all in one desktop workspace.</p>
+        <div class="hero-actions"><button class="button button-primary" type="button" data-action="download"><svg aria-hidden="true" class="icon"><use href="#i-windows"/></svg><span data-i18n="downloadWindows">Get Pilot for Windows</span></button><a class="text-link" href="#features" data-i18n="explore">Explore the features</a></div>
+        <p class="hero-footnote"><svg aria-hidden="true" class="icon"><use href="#i-screen"/></svg><span data-i18n="heroFootnote">Built for desktop. Made for your everyday.</span></p>
+      </div>
+      <div class="hero-art">
+        <div class="art-grid" aria-hidden="true"></div>
+        <div class="art-caption"><span class="caption-line"></span><span data-i18n="artCaption">A LITTLE HELP, RIGHT WHERE YOU CHAT.</span></div>
+        <div class="product-window" aria-label="Illustrative product preview" data-i18n-label="previewLabel">
+          <div class="window-title"><div class="mini-brand"><img src="./assets/app-icon.png" alt="" width="22" height="22">WhatsApp Pilot</div><div class="window-controls" aria-hidden="true"><span>−</span><span>□</span><span>×</span></div></div>
+          <div class="product-body">
+            <div class="product-rail" aria-hidden="true"><span class="rail-active"><svg aria-hidden="true" class="icon"><use href="#i-chat"/></svg></span><span><svg aria-hidden="true" class="icon"><use href="#i-restore"/></svg></span><span><svg aria-hidden="true" class="icon"><use href="#i-reply"/></svg></span><span><svg aria-hidden="true" class="icon"><use href="#i-broadcast"/></svg></span><span class="rail-bottom"><svg aria-hidden="true" class="icon"><use href="#i-sliders"/></svg></span></div>
+            <div class="product-chats">
+              <div class="chats-title" data-i18n="demoChats">Chats</div><div class="demo-search"><svg aria-hidden="true" class="icon"><use href="#i-search"/></svg><span data-i18n="demoSearch">Find a conversation</span></div>
+              <div class="chat-item selected"><div class="avatar avatar-peach">AL</div><div><strong>Alex Lee</strong><p data-i18n="demoListMessage">Perfect, thank you!</p><span class="tag tag-green" data-i18n="tagCustomer">Customer</span></div></div>
+              <div class="chat-item"><div class="avatar avatar-lavender">DS</div><div><strong>Design Studio</strong><p data-i18n="demoStudio">See you tomorrow</p><span class="tag tag-purple" data-i18n="tagTeam">Team</span></div></div>
+              <div class="chat-item"><div class="avatar avatar-blue">JM</div><div><strong>Jamie Morgan</strong><p data-i18n="demoJamie">That looks great</p></div></div>
+              <div class="chat-item"><div class="avatar avatar-mint">WC</div><div><strong>Weekend Club</strong><p data-i18n="demoWeekend">Photo</p></div></div>
+            </div>
+            <div class="product-conversation">
+              <div class="conversation-header"><div class="avatar avatar-peach">AL</div><div><strong>Alex Lee</strong><span data-i18n="demoContact">Contact</span></div><svg aria-hidden="true" class="icon"><use href="#i-search"/></svg></div>
+              <div class="conversation-note"><svg aria-hidden="true" class="icon"><use href="#i-tag"/></svg><span class="tag tag-green" data-i18n="tagCustomer">Customer</span><span data-i18n="demoNote">Prefers a morning follow-up</span></div>
+              <div class="conversation-messages"><span class="day-label" data-i18n="demoToday">Today</span><div class="bubble bubble-in"><span data-i18n="demoIncoming">Hi! What are your opening hours?</span><time>09:41</time></div><div class="bubble bubble-out"><div class="quote"><strong>Alex Lee</strong><span data-i18n="demoIncoming">Hi! What are your opening hours?</span></div><span data-i18n="demoReply">Hello! We're here Monday–Friday, 9 am–6 pm. How can we help?</span><time>09:41 <span class="double-check">✓✓</span></time></div><div class="reply-indicator"><svg aria-hidden="true" class="icon"><use href="#i-check"/></svg><span data-i18n="demoRuleMatched">Opening hours · rule matched</span></div><div class="bubble bubble-in bubble-last"><span data-i18n="demoListMessage">Perfect, thank you!</span><time>09:42</time></div></div>
+              <div class="demo-composer"><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg><span data-i18n="demoComposer">Type a message</span><span class="composer-mic" aria-hidden="true">◖</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-rule"><span class="floating-icon"><svg aria-hidden="true" class="icon"><use href="#i-reply"/></svg></span><div><strong data-i18n="floatTitle">One less reply to type.</strong><span data-i18n="floatText">Your rules. Your personal touch.</span></div><svg aria-hidden="true" class="icon floating-check"><use href="#i-check"/></svg></div>
+        <p class="demo-disclaimer" data-i18n="demoDisclaimer">Illustrative preview · Fictional conversations</p>
+      </div>
+    </section>
+
+    <div class="feature-strip container" aria-label="Core features" data-i18n-label="coreLabel"><a href="#features" data-open-feature="annotations"><svg aria-hidden="true" class="icon"><use href="#i-tag"/></svg><span data-i18n="tabTags">Tags & notes</span></a><a href="#features" data-open-feature="replies"><svg aria-hidden="true" class="icon"><use href="#i-reply"/></svg><span data-i18n="tabReplies">Auto replies</span></a><a href="#features" data-open-feature="restore"><svg aria-hidden="true" class="icon"><use href="#i-restore"/></svg><span data-i18n="tabRestore">Message recovery</span></a><a href="#features" data-open-feature="broadcast"><svg aria-hidden="true" class="icon"><use href="#i-broadcast"/></svg><span data-i18n="tabBroadcast">Broadcasts</span></a></div>
+
+    <section id="features" class="features-section container section-space">
+      <div class="section-heading"><div><p class="eyebrow" data-i18n="featuresEyebrow">SMALL TOOLS. BIG DIFFERENCE.</p><h2><span data-i18n="featuresTitle1">Stay in the conversation.</span><br><span class="muted-text" data-i18n="featuresTitle2">Pilot handles the extras.</span></h2></div><p data-i18n="featuresIntro">Useful additions, built around the way you already chat. Turn on the ones you need. Make them yours.</p></div>
+      <div class="feature-tabs" role="tablist" aria-label="Explore features" data-i18n-label="tabsLabel"><button type="button" role="tab" id="tab-annotations" aria-controls="panel-annotations" aria-selected="true" data-feature="annotations"><svg aria-hidden="true" class="icon"><use href="#i-tag"/></svg><span data-i18n="tabTags">Tags & notes</span></button><button type="button" role="tab" id="tab-replies" aria-controls="panel-replies" aria-selected="false" tabindex="-1" data-feature="replies"><svg aria-hidden="true" class="icon"><use href="#i-reply"/></svg><span data-i18n="tabReplies">Auto replies</span></button><button type="button" role="tab" id="tab-restore" aria-controls="panel-restore" aria-selected="false" tabindex="-1" data-feature="restore"><svg aria-hidden="true" class="icon"><use href="#i-restore"/></svg><span data-i18n="tabRestore">Message recovery</span></button><button type="button" role="tab" id="tab-broadcast" aria-controls="panel-broadcast" aria-selected="false" tabindex="-1" data-feature="broadcast"><svg aria-hidden="true" class="icon"><use href="#i-broadcast"/></svg><span data-i18n="tabBroadcast">Broadcasts</span></button></div>
+
+      <div id="panel-annotations" class="feature-panel" role="tabpanel" aria-labelledby="tab-annotations" tabindex="0">
+        <div class="feature-copy"><span class="feature-kicker" data-i18n="tagsKicker">A LITTLE CONTEXT GOES A LONG WAY</span><h3 data-i18n="tagsTitle">Remember the person.
+Not just the chat.</h3><p data-i18n="tagsBody">A customer, a teammate, a conversation to come back to. Give every contact or group the context it deserves, right inside WhatsApp.</p><ul class="check-list"><li data-i18n="tagsBullet1">Colorful tags you can spot in your chat list</li><li data-i18n="tagsBullet2">Notes you can read and edit in the conversation</li><li data-i18n="tagsBullet3">Saved locally, separately for each account</li></ul></div>
+        <div class="feature-visual tags-visual"><div class="note-card"><div class="note-card-header"><div class="avatar avatar-peach">AL</div><div><strong>Alex Lee</strong><span data-i18n="noteSubtitle">A little context for next time</span></div><svg aria-hidden="true" class="icon"><use href="#i-tag"/></svg></div><div class="note-card-body"><span class="field-label" data-i18n="noteTags">TAGS</span><div class="sample-tags"><span class="tag tag-green" data-i18n="tagCustomer">Customer</span><span class="tag tag-orange" data-i18n="tagFollowUp">Follow up</span></div><span class="field-label" data-i18n="noteLabel">NOTE</span><div class="sample-note" data-i18n="sampleNote">Interested in the new collection.
+Prefers a morning follow-up ☀</div><div class="saved-indicator"><svg aria-hidden="true" class="icon"><use href="#i-check"/></svg><span data-i18n="savedLocally">Saved on this device</span></div></div></div><div class="annotation-sticker"><svg aria-hidden="true" class="icon"><use href="#i-chat"/></svg><span data-i18n="tagsSticker">The details, without the detective work.</span></div></div>
+      </div>
+
+      <div id="panel-replies" class="feature-panel" role="tabpanel" aria-labelledby="tab-replies" tabindex="0" hidden>
+        <div class="feature-copy"><span class="feature-kicker" data-i18n="repliesKicker">LET YOUR RULES DO THE REPEATING</span><h3 data-i18n="repliesTitle">Thoughtful replies.
+A little less typing.</h3><p data-i18n="repliesBody">Answer familiar questions with a reply you wrote. Match incoming text, choose where each rule works, and give every rule its own cooldown.</p><ul class="check-list"><li data-i18n="repliesBullet1">Match a keyword or an exact message</li><li data-i18n="repliesBullet2">Choose private chats, groups, all, or selected chats</li><li data-i18n="repliesBullet3">Run multiple rules with independent controls</li></ul></div>
+        <div class="feature-visual replies-visual"><div class="rule-card"><div class="rule-card-heading"><span class="floating-icon"><svg aria-hidden="true" class="icon"><use href="#i-reply"/></svg></span><strong data-i18n="ruleName">Opening hours</strong><span class="demo-toggle" aria-hidden="true"></span></div><div class="rule-field"><span data-i18n="ruleWhen">When a message contains</span><strong class="keyword" data-i18n="ruleKeyword">opening hours</strong></div><div class="rule-field"><span data-i18n="ruleReplyLabel">Reply with</span><p data-i18n="demoReply">Hello! We're here Monday–Friday, 9 am–6 pm. How can we help?</p></div><div class="rule-options"><span><svg aria-hidden="true" class="icon"><use href="#i-chat"/></svg><span data-i18n="ruleScope">Private chats</span></span><span><svg aria-hidden="true" class="icon"><use href="#i-restore"/></svg><span data-i18n="ruleCooldown">60s cooldown</span></span></div></div><span class="visual-caption" data-i18n="ruleCaption">Set it up once. Stay in control.</span></div>
+      </div>
+
+      <div id="panel-restore" class="feature-panel" role="tabpanel" aria-labelledby="tab-restore" tabindex="0" hidden>
+        <div class="feature-copy"><span class="feature-kicker" data-i18n="restoreKicker">KEEP THE CONTEXT CLOSE</span><h3 data-i18n="restoreTitle">Deleted there.
+Still saved here.</h3><p data-i18n="restoreBody">When a message is deleted, see the copy Pilot already saved in its original place. Read the text, view the picture, or play saved media without leaving the chat.</p><ul class="check-list"><li data-i18n="restoreBullet1">Text, images, video, voice messages, and files</li><li data-i18n="restoreBullet2">Local copies shown in the original conversation</li><li data-i18n="restoreBullet3">Encrypted storage with controls to clear your history</li></ul><p class="feature-fine-print" data-i18n="restoreLimit">Works only for supported content saved while the feature is enabled. It cannot recover messages that were never backed up.</p></div>
+        <div class="feature-visual restore-visual"><div class="restore-thread"><div class="day-label" data-i18n="demoToday">Today</div><div class="restore-bubble"><span class="deleted-label"><svg aria-hidden="true" class="icon"><use href="#i-restore"/></svg><span data-i18n="deletedMessage">This message was deleted</span></span><div class="retained-message"><span class="retained-label"><svg aria-hidden="true" class="icon"><use href="#i-lock"/></svg><span data-i18n="localCopy">Deleted · Local copy</span></span><p data-i18n="savedMessage">Let's meet at the café at 10 tomorrow. I'll bring the samples!</p></div><time>14:26</time></div><div class="media-preview"><span class="audio-play" aria-hidden="true">▶</span><div class="waveform" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>0:12</span></div><span class="visual-caption" data-i18n="restoreCaption">Saved media stays part of the conversation.</span></div></div>
+      </div>
+
+      <div id="panel-broadcast" class="feature-panel" role="tabpanel" aria-labelledby="tab-broadcast" tabindex="0" hidden>
+        <div class="feature-copy"><span class="feature-kicker" data-i18n="broadcastKicker">ONE UPDATE. THE RIGHT CONVERSATIONS.</span><h3 data-i18n="broadcastTitle">Write it once.
+Choose who gets it.</h3><p data-i18n="broadcastBody">Share a text update with the chats you choose. Review the recipient list, set a sending interval, and follow the progress as Pilot works through it.</p><ul class="check-list"><li data-i18n="broadcastBullet1">Choose individual chats, groups, or a custom selection</li><li data-i18n="broadcastBullet2">Preview recipients before you start</li><li data-i18n="broadcastBullet3">Pause, continue, or stop from one place</li></ul></div>
+        <div class="feature-visual broadcast-visual"><div class="broadcast-card"><div class="broadcast-title"><svg aria-hidden="true" class="icon"><use href="#i-broadcast"/></svg><strong data-i18n="broadcastSampleTitle">A little studio update</strong><span class="tag tag-purple" data-i18n="broadcastDraft">Draft</span></div><p class="broadcast-message" data-i18n="broadcastSample">Our new collection is ready! Let us know if you'd like to take a look.</p><div class="recipient"><span class="selected-check">✓</span><span class="avatar avatar-peach">AL</span><span>Alex Lee</span></div><div class="recipient"><span class="selected-check">✓</span><span class="avatar avatar-blue">JM</span><span>Jamie Morgan</span></div><div class="recipient"><span class="selected-check">✓</span><span class="avatar avatar-lavender">DS</span><span>Design Studio</span></div><div class="broadcast-bottom"><span data-i18n="broadcastRecipients">3 selected chats</span><strong data-i18n="broadcastInterval">10s interval</strong></div></div><span class="visual-caption" data-i18n="broadcastCaption">Your list. Your pace. Your message.</span></div>
+      </div>
+      <p class="feature-demo-note" data-i18n="featureDemoNote">Feature illustrations use sample content. Nothing is sent from this website.</p>
+    </section>
+
+    <section class="everyday-section container">
+      <div class="everyday-intro"><p class="eyebrow" data-i18n="everydayEyebrow">COMFORTABLY FAMILIAR</p><h2 data-i18n="everydayTitle">Fits right into
+your everyday.</h2></div>
+      <div class="everyday-item"><svg aria-hidden="true" class="icon"><use href="#i-screen"/></svg><h3 data-i18n="desktopTitle">A proper desktop home</h3><p data-i18n="desktopBody">A saved login session, desktop notifications, and light or dark app themes. Ready when you are.</p></div>
+      <div class="everyday-item"><svg aria-hidden="true" class="icon"><use href="#i-lock"/></svg><h3 data-i18n="localTitle">Your extras stay local</h3><p data-i18n="localBody">Notes, reply rules, and saved message copies are encrypted on your device. You choose what to enable.</p></div>
+      <div class="everyday-item"><svg aria-hidden="true" class="icon"><use href="#i-language"/></svg><h3 data-i18n="languageTitle">Feels right in either language</h3><p data-i18n="languageBody">Start in English or switch to 简体中文 in settings. Pilot remembers your preference.</p></div>
+    </section>
+
+    <section id="getting-started" class="getting-started container">
+      <div class="start-heading"><div><p class="eyebrow" data-i18n="startEyebrow">MAKE YOURSELF AT HOME</p><h2 data-i18n="startTitle">A familiar start.
+A better daily flow.</h2></div><p data-i18n="startIntro">Keep your WhatsApp account. Bring a few useful tools to your desktop.</p></div>
+      <div class="steps"><article><span class="step-icon"><svg aria-hidden="true" class="icon"><use href="#i-download"/></svg></span><h3 data-i18n="step1Title">Get Pilot</h3><p data-i18n="step1Body">Download the Windows app and open it on your computer.</p></article><article><span class="step-icon"><svg aria-hidden="true" class="icon"><use href="#i-scan"/></svg></span><h3 data-i18n="step2Title">Link your WhatsApp</h3><p data-i18n="step2Body">Open Linked devices in WhatsApp on your phone, then scan the QR code.</p></article><article><span class="step-icon"><svg aria-hidden="true" class="icon"><use href="#i-sliders"/></svg></span><h3 data-i18n="step3Title">Make it yours</h3><p data-i18n="step3Body">Add your first tag or reply rule. Turn on the features that fit your day.</p></article></div>
+    </section>
+
+    <section id="faq" class="faq-section container section-space"><div class="faq-heading"><p class="eyebrow" data-i18n="faqEyebrow">A FEW THINGS TO KNOW</p><h2 data-i18n="faqTitle">Good questions.
+Straight answers.</h2><p data-i18n="faqIntro">A little clarity before you get started.</p></div><div class="faq-list">
+      <details><summary><span data-i18n="faq1Question">Is this an official WhatsApp app?</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary><p data-i18n="faq1Answer">No. WhatsApp Pilot is an independent desktop client that enhances WhatsApp Web. It is not affiliated with, endorsed by, or sponsored by WhatsApp or Meta.</p></details>
+      <details><summary><span data-i18n="faq2Question">Which platforms are supported?</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary><p data-i18n="faq2Answer">The current release focuses on Windows. You need an existing WhatsApp account and an internet connection that can access WhatsApp Web.</p></details>
+      <details><summary><span data-i18n="faq3Question">Can it recover every deleted message?</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary><p data-i18n="faq3Answer">Only supported messages and media that Pilot successfully saved before they were deleted. Enable message recovery first and keep the app running. Previously deleted messages, unsaved media, and view-once content cannot be recovered. Saved copies have a 7-day retention period and storage limits.</p></details>
+      <details><summary><span data-i18n="faq4Question">Do auto replies work when the app is closed?</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary><p data-i18n="faq4Answer">No. Pilot needs to stay open, connected, and logged in. Auto replies handle new incoming text while your rules are enabled. Broadcasts pause when the app closes or disconnects, and you manually continue them when you return.</p></details>
+      <details><summary><span data-i18n="faq5Question">Where are my notes and rules stored?</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary><p data-i18n="faq5Answer">Tags, notes, auto-reply rules, broadcast drafts, and saved message copies are stored locally with encryption and separated by WhatsApp account. Your WhatsApp connection still uses WhatsApp's services.</p></details>
+      <details><summary><span data-i18n="faq6Question">Can I send images in a broadcast?</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary><p data-i18n="faq6Answer">Broadcasts currently support text. You select from chats loaded in WhatsApp Web, review the recipients, and set the sending interval before starting.</p></details>
+    </div></section>
+
+    <section id="download" class="download-section container"><div><img src="./assets/app-icon.png" width="66" height="66" alt="" loading="lazy"><p class="eyebrow" data-i18n="downloadEyebrow">A LITTLE MORE PILOT. A LITTLE LESS WORK.</p><h2 data-i18n="downloadTitle">Make room for better conversations.</h2><p data-i18n="downloadBody">Give your WhatsApp a desktop workspace that does a little more.</p><button class="button button-primary" type="button" data-action="download"><svg aria-hidden="true" class="icon"><use href="#i-windows"/></svg><span data-i18n="downloadWindows">Get Pilot for Windows</span></button><span class="download-meta"><span data-i18n="windowsDesktop">Windows desktop</span> <span aria-hidden="true">·</span> <span data-version>v0.1.0</span> <span aria-hidden="true">·</span> English / 简体中文</span></div></section>
+
+    <section class="feedback-section container"><div class="feedback-icon"><svg aria-hidden="true" class="icon"><use href="#i-chat"/></svg></div><div><h3 data-i18n="feedbackTitle">Have an idea? We're listening.</h3><p data-i18n="feedbackBody">Tell us what could work better, or what you'd love to see next.</p></div><button class="button button-outline" type="button" data-action="feedback" data-i18n="feedbackButton">Share feedback</button></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-top"><a class="brand" href="#"><img src="./assets/app-icon.png" width="32" height="32" alt=""><span>WhatsApp <strong>Pilot</strong></span></a><div class="footer-links"><a href="#features" data-i18n="navFeatures">Features</a><a href="#faq" data-i18n="navFaq">FAQ</a><button type="button" data-action="privacy" data-i18n="privacyButton">Website privacy</button></div></div><div class="container footer-bottom"><p>© <span data-year>2026</span> WhatsApp Pilot</p><p data-i18n="disclaimer">An independent project. Not affiliated with WhatsApp or Meta.</p></div></footer>
+
+  <dialog id="info-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description"><button type="button" class="dialog-close" data-close-dialog aria-label="Close" data-i18n-label="close"><svg aria-hidden="true" class="icon"><use href="#i-close"/></svg></button><img src="./assets/app-icon.png" width="48" height="48" alt=""><h2 id="dialog-title"></h2><p id="dialog-description"></p><button class="button button-primary" type="button" data-close-dialog data-i18n="understood">Got it</button></dialog>
+  <noscript><div class="noscript-notice">This page is available in English without JavaScript. Enable JavaScript to switch languages, explore feature tabs, and use download or feedback buttons.</div></noscript>
+</body>
+</html>
