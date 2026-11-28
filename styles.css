@@ -16,5 +16,10 @@ html[lang=zh-CN] h1{font-size:clamp(44px,3.9vw,60px);letter-spacing:-1.5px;line-
 .feature-kicker,.feature-demo-note,.demo-disclaimer,.download-meta,.footer-bottom,.feature-copy .feature-fine-print,.download-section p:not(.eyebrow){color:#66785e}
 .eyebrow,.everyday-intro .eyebrow,.start-heading .eyebrow,.download-section .eyebrow{font-size:.75rem}
 .muted-text{color:#72836e}
+.nav-contact{padding:0;background:none;font:inherit;white-space:nowrap}.nav-contact:hover{color:var(--green)}
+.feedback-section>div:nth-child(2){flex:1;min-width:0}.feedback-actions{display:flex;align-items:center;gap:10px;margin-left:auto;flex-shrink:0}.feedback-actions .button{margin-left:0}
+.dialog-contact{margin-top:22px;padding:16px;background:var(--mint);border:1px solid var(--line);border-radius:9px}.dialog-contact>span{display:block;font-size:.875rem;color:var(--muted);margin-bottom:7px}.contact-email{display:block;width:fit-content;max-width:100%;font-size:1rem;line-height:1.65;font-weight:600;color:var(--green);overflow-wrap:anywhere;user-select:text;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:959px){.feedback-section{flex-wrap:wrap}.feedback-actions{flex-wrap:wrap;justify-content:flex-end;max-width:100%}}
+@media(max-width:639px){.feedback-actions{grid-column:2;margin:3px 0 0;justify-content:flex-start;gap:9px}.feedback-actions .button{margin:0}.dialog-contact{padding:13px}}
 @media(max-width:639px){.hero-description,html[lang=zh-CN] .hero-description{font-size:1rem}.faq-list summary{font-size:1rem}.feature-kicker{font-size:.75rem}.hero-copy .eyebrow{font-size:.75rem}.demo-disclaimer{bottom:3px;right:12px;font-size:.6875rem}.hero-art{margin-top:5px}.feature-visual{padding-inline:20px}.feature-tabs button{padding:12px 6px;gap:6px}.footer-links{flex-wrap:wrap;gap:16px 25px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}

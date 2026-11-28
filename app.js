@@ -17,6 +17,8 @@
     downloadPendingBody: 'The Windows download is not available here yet. Please check back soon.',
     feedbackPendingTitle: 'A place for your ideas, coming soon.',
     feedbackPendingBody: 'The feedback channel is not open yet. Please check back soon to share a suggestion or report a problem.',
+    contactTitle: 'Contact me',
+    contactBody: 'Have a question, suggestion, or feedback? You can contact me by email.',
     privacyTitle: 'A simple website. A small footprint.',
     privacyBody: 'This website stores only your language preference in this browser. It does not connect to your WhatsApp account and does not include analytics or tracking scripts.\n\nWhen hosted on GitHub Pages, GitHub may log visitor IP addresses for security. Download and feedback links open external services with their own privacy policies. GitHub feedback requires a GitHub account; feedback submitted to a public repository is public.'
   });
@@ -30,6 +32,10 @@
     navStart: '如何使用',
     navFaq: '常见问题',
     navDownload: '获取 Pilot',
+    contactButton: '联系我',
+    contactEmailLabel: '邮箱',
+    contactTitle: '联系我',
+    contactBody: '如果你有问题、建议或反馈，可以通过以下邮箱联系我。',
     heroEyebrow: '熟悉的 WHATSAPP，更多可能。',
     heroTitle1: '少一些重复操作，',
     heroTitle2: '多一些自在沟通。',
@@ -181,10 +187,12 @@
     const keys = {
       download: ['downloadPendingTitle', 'downloadPendingBody'],
       feedback: ['feedbackPendingTitle', 'feedbackPendingBody'],
-      privacy: ['privacyTitle', 'privacyBody']
+      privacy: ['privacyTitle', 'privacyBody'],
+      contact: ['contactTitle', 'contactBody']
     }[dialogKind];
     document.querySelector('#dialog-title').textContent = translate(keys[0]);
     document.querySelector('#dialog-description').textContent = translate(keys[1]);
+    document.querySelector('#dialog-contact').hidden = dialogKind !== 'contact';
   }
 
   function setLanguage(next, remember = true) {
@@ -248,7 +256,7 @@
 
   function performAction(action) {
     const config = window.PILOT_SITE || {};
-    if (action === 'privacy') return showDialog('privacy');
+    if (action === 'privacy' || action === 'contact') return showDialog(action);
     const url = action === 'download' ? safeUrl(config.downloadUrl) : safeUrl(config.repositoryUrl, true);
     if (!url) return showDialog(action);
     if (action === 'feedback') url.pathname += '/issues/new/choose';
