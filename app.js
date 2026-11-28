@@ -257,6 +257,8 @@
   function performAction(action) {
     const config = window.PILOT_SITE || {};
     if (action === 'privacy' || action === 'contact') return showDialog(action);
+    // Unknown actions must never silently fall through to the repository URL.
+    if (action !== 'download' && action !== 'feedback') return;
     const url = action === 'download' ? safeUrl(config.downloadUrl) : safeUrl(config.repositoryUrl, true);
     if (!url) return showDialog(action);
     if (action === 'feedback') url.pathname += '/issues/new/choose';

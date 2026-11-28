@@ -39,6 +39,10 @@ window.PILOT_SITE = Object.freeze({
 
 页面使用相对资源路径，支持 GitHub Pages 的仓库子路径，也可绑定自己的域名。发布流程只上传网页文件和 `assets`，不上传说明文档、预览脚本或反馈模板。
 
+发布时会自动根据 `app.js`、`styles.css` 和 `site-config.js` 的内容生成资源版本号。更新脚本、样式或下载链接后，新页面会使用新的资源地址，减少浏览器继续使用旧文件的问题。你无需手动修改版本号；本地也可运行 `npm run build` 将发布文件整理到 `_site/`，不需要安装额外依赖。
+
+如果之前上传的是旧版工作流，请同时更新 `.github/workflows/pages.yml` 和 `scripts/prepare-site.cjs`。已有访客第一次切换到这套发布方式时，若仍看到缓存的旧首页，可按 `Ctrl+F5` 强制刷新一次。只修改 HTML 中的缓存提示不能替代资源版本号。
+
 ## 意见反馈
 
 仓库内已包含中英文「问题反馈」和「功能建议」表单。确认 **Settings → General → Features → Issues** 已开启，填写 `repositoryUrl` 后即可使用网页的反馈入口。用户需登录 GitHub 才能提交，公开仓库内的反馈公开可见。
@@ -53,5 +57,6 @@ window.PILOT_SITE = Object.freeze({
 - `.github/workflows/pages.yml`：GitHub Pages 自动发布。
 - `.github/ISSUE_TEMPLATE/`：中英文反馈表单。
 - `scripts/serve.cjs`：只供本地预览的静态服务器，不会发布。
+- `scripts/prepare-site.cjs`：整理发布文件并自动生成资源版本号。
 
 GitHub 发布配置参考：[使用自定义工作流部署 GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
